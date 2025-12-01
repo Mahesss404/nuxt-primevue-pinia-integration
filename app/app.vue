@@ -1,6 +1,8 @@
 <template>
   <div>
     <NuxtRouteAnnouncer />
-    <NuxtWelcome />
-  </div>
+    <h3>Ini Contoh nuxt</h3>
+
+    <Rating class="" />
+</div>
 </template>
