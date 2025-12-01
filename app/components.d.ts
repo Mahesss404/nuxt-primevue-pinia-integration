@@ -8,5 +8,8 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    InputText: typeof import('primevue/inputtext').default;
+    Button: typeof import('primevue/button').default;
+    Checkbox: typeof import('primevue/checkbox').default;
   }
 }
